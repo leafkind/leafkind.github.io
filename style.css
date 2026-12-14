@@ -1,0 +1,41 @@
+/* Paleta Dormitorio de noche + acento salvia (misma que AlarmSets, ui/theme/Color.kt) */
+@font-face { font-family: Outfit; src: url(fonts/outfit_regular.ttf) format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: Outfit; src: url(fonts/outfit_medium.ttf) format("truetype"); font-weight: 500; font-display: swap; }
+
+:root {
+  --bg: #1C1C1E; --card: #2A2A2D; --divider: #424246;
+  --text: #F0EDE7; --sub: #C2BDB5; --muted: #9E998F; --accent: #A6C49F;
+}
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #F7F5F1; --card: #EFECE7; --divider: #D3CFC8;
+    --text: #1C1B19; --sub: #56524C; --muted: #6F6A63; --accent: #466B41;
+  }
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 400 1.0625rem/1.6 Outfit, system-ui, sans-serif;
+}
+main { max-width: 40rem; margin: 0 auto; padding: 4rem 1.5rem 3rem; }
+h1, h2, h3 { font-weight: 500; line-height: 1.25; }
+h1 { font-size: 2.25rem; margin: 0 0 .75rem; }
+h2 { font-size: 1.25rem; margin: 2.5rem 0 .5rem; }
+h3 { font-size: 1.0625rem; margin: 1.75rem 0 .25rem; }
+p, li { color: var(--sub); }
+a { color: var(--accent); text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+.brand { display: flex; align-items: center; gap: .6rem; font-weight: 500; color: var(--text); text-decoration: none; margin-bottom: 3rem; }
+.brand svg { width: 1.6rem; height: 1.6rem; color: var(--accent); }
+.lead { font-size: 1.25rem; color: var(--text); }
+.promise { color: var(--accent); font-weight: 500; }
+
+.app { background: var(--card); border-radius: 1rem; padding: 1.25rem 1.5rem; margin-top: 1rem; }
+.app h3 { margin-top: 0; }
+.app p { margin: .25rem 0 .75rem; }
+
+hr { border: 0; border-top: 1px solid var(--divider); margin: 3rem 0 1.5rem; }
+footer { font-size: .9375rem; color: var(--muted); }
+footer p { color: var(--muted); margin: .25rem 0; }
